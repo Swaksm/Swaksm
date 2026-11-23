@@ -9,7 +9,7 @@ I build my own tools on the side, mostly in Rust and Python.
 
 **Featured — [Kleaner](https://github.com/Swaksm/Kleaner)**
 
-A free Windows disk cleaner that explains before it deletes. Every large file gets a verdict from 108 hand-written rules — it never guesses. Knows dev, gaming and AI machines. No telemetry, portable exe.
+A free Windows disk cleaner that explains before it deletes. Every large file gets a verdict from 125 hand-written rules — it never guesses. Knows dev, gaming and AI machines. No telemetry, portable exe.
 
 [Download](https://swaks.org/kleaner/) · [Source](https://github.com/Swaksm/Kleaner) · Rust, Tauri, MIT
 
