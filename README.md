@@ -1,7 +1,7 @@
 ### Matthieu Izac
 
 Software developer in Nantes. Work-study Master's at EPSI, building point-of-sale software at DGSYS.
-I build my own tools on the side, mostly in Rust and Python.
+I build my own tools on the side.
 
 [swaks.org](https://swaks.org) · [LinkedIn](https://www.linkedin.com/in/matthieu-izac-257758292/) · [swks.pro@gmail.com](mailto:swks.pro@gmail.com)
 
